@@ -1,0 +1,112 @@
+﻿.venv\Scripts\python : INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 
+"HTTP/1.1 200 OK"
+At line:4 char:1
++ .venv\Scripts\python tests/debug_3600.py 2>&1 | Out-File -FilePath de ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:httpx2:HTT...TTP/1.1 200 OK":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:sentence_transformers.base.model:Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 199/199 [00:00<00:00, 2853.22it/s]
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templa
+tes?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx2:HTTP Request: GET 
+https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: HEAD 
+https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/2_Normalize/config.json 
+"HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a 
+HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:carve:FAISS unavailable: No module named 'faiss'
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 
+Temporary Redirect"
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f
+7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx2:HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7
+d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+INFO:sentence_transformers.base.model:No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a 
+new CrossEncoder model.
+
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 105/105 [00:00<00:00, 2383.58it/s]
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/addition
+al_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additiona
+l_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx2:HTTP Request: GET 
+https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 
+307 Temporary Redirect"
+INFO:httpx2:HTTP Request: GET 
+https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 
+200 OK"
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  6.52it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  6.49it/s]
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli "HTTP/1.1 
+200 OK"
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/tree/main/
+additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx2:HTTP Request: GET 
+https://huggingface.co/api/models/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/tree/main?recursive=true&expand=false 
+"HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli "HTTP/1.1 
+200 OK"
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli "HTTP/1.1 
+200 OK"
+C:\Users\NABHONIL\Desktop\trash\nlp project\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: 
+`torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  27%|##6       | 54/202 [00:00<00:00, 521.00it/s]
+Loading weights: 100%|##########| 202/202 [00:00<00:00, 1296.75it/s]
+Claim: Northstar employed 3,600 people as of December 2025.
+Verdict: SUPPORTED (conf=1.00)
+
+Evidence:
+  nli=SUPPORTS conf=1.00 override=None src=companyreportcomplex.txt
+    Northstar employed 3,600 people as of December 2025, including approximately 900 engineers.
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    Northstar Technologies had approximately 4.8 million registered users across its software portfolio at the end of Decemb
+  nli=NEUTRAL conf=0.07 override=reverse NLI not confirmed src=outsiderreviewcomplex.txt
+    Its workforce consisted of approximately 3,850 full-time employees in December 2025, of whom around 900 were engineers.
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    Northstar's customer support division resolved approximately 82,000 service requests in 2025. The company operates 14 re
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    The company maintains cloud infrastructure in India and Singapore. Northstar allocated Rs.12 crore to employee training an
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    Its employee attrition rate was recorded at 11% during 2025. Northstar plans to open a new research centre in Chennai by
+  nli=NEUTRAL conf=0.99 override=None src=companyreportcomplex.txt
+    The company reported 4.8 million registered users across its software products as of December 2025.
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Northstar Technologies reported annual revenue of Rs.480 crore in 2025, representing a 16% increase over the previous year
+  nli=NEUTRAL conf=0.99 override=None src=outsiderreviewcomplex.txt
+    Northstar was founded in 2018 and maintains its headquarters in Hyderabad. The company's research and development spendi
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Northstar reported that 45% of its electricity consumption came from renewable sources in 2025.
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Northstar's cloud platform experienced an outage lasting approximately 7 hours in August 2025, affecting customers in th
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Northstar plans to establish a new research centre in Chennai by 2027.
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    A technical incident in August 2025 caused Northstar's cloud platform to become unavailable for approximately 70 minutes
+  nli=NEUTRAL conf=0.82 override=None src=companyreportcomplex.txt
+    The company launched a cybersecurity training programme for 1,200 employees in June 2025. Its annual employee attrition 
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Its customer support division handled approximately 82,000 service requests during 2025.
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    The company spent Rs.18 crore on employee training and professional development in 2025.
+  nli=NEUTRAL conf=0.77 override=None src=outsiderreviewcomplex.txt
+    The company introduced a cybersecurity training programme in June 2025, covering approximately 1,200 employees.
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    The company generated a net profit of Rs.52 crore during 2025.
+  nli=NEUTRAL conf=1.00 override=None src=outsiderreviewcomplex.txt
+    Customers in three countries were affected. The company's annual revenue reached Rs.480 crore in 2025, which was approxima
+  nli=NEUTRAL conf=1.00 override=None src=companyreportcomplex.txt
+    Its research and development expenditure reached Rs.64 crore in 2025.

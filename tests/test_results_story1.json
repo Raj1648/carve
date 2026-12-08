@@ -1,0 +1,1688 @@
+{
+  "total": 17,
+  "passed": 15,
+  "failed": 2,
+  "results": [
+    {
+      "label": "A1: Maya Sen joined as CSO in March 2023",
+      "claim": "Dr. Maya Sen joined the organisation in March 2023 as its chief scientific officer.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9950934741133858,
+      "passed": true,
+      "note": "Direct match from story1.txt line 1",
+      "diagnostics": {
+        "queries": [
+          "Dr. Maya Sen joined the organisation in March 2023 as its chief scientific officer.",
+          "Sen join",
+          "Sen 2023"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.9951171875,
+            "override": null,
+            "rerank_score": 10.644552230834961
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.5986328125,
+            "override": null,
+            "rerank_score": -4.219362258911133
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99609375,
+            "override": null,
+            "rerank_score": -6.44013786315918
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": -6.987887859344482
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9677734375,
+            "override": null,
+            "rerank_score": -7.127912521362305
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -8.157628059387207
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98779296875,
+            "override": null,
+            "rerank_score": -9.756160736083984
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -10.027719497680664
+          }
+        ]
+      }
+    },
+    {
+      "label": "A2: Climate modelling programme not discontinued",
+      "claim": "The institute has not discontinued its climate modelling programme.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9941096054685847,
+      "passed": true,
+      "note": "Direct match from story1.txt line 3",
+      "diagnostics": {
+        "queries": [
+          "The institute has not discontinued its climate modelling programme.",
+          "institute discontinue"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.994140625,
+            "override": null,
+            "rerank_score": 10.374985694885254
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -4.468076705932617
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": -6.916553020477295
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98583984375,
+            "override": null,
+            "rerank_score": -6.941757678985596
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98974609375,
+            "override": null,
+            "rerank_score": -8.887319564819336
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9931640625,
+            "override": null,
+            "rerank_score": -8.94576644897461
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98876953125,
+            "override": null,
+            "rerank_score": -9.662652969360352
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98486328125,
+            "override": null,
+            "rerank_score": -10.788230895996094
+          }
+        ]
+      }
+    },
+    {
+      "label": "A3: 12 major research projects in 2025",
+      "claim": "The institute successfully completed 12 major research projects in 2025.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9906878942956939,
+      "passed": true,
+      "note": "Direct match from story1.txt line 5",
+      "diagnostics": {
+        "queries": [
+          "The institute successfully completed 12 major research projects in 2025.",
+          "institute complete",
+          "institute 12",
+          "institute 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.99072265625,
+            "override": null,
+            "rerank_score": 10.257631301879883
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": 2.98927903175354
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.94970703125,
+            "override": null,
+            "rerank_score": -1.2607492208480835
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -2.1606240272521973
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98681640625,
+            "override": null,
+            "rerank_score": -4.28459358215332
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -6.2170610427856445
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -8.321149826049805
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.97509765625,
+            "override": null,
+            "rerank_score": -8.494348526000977
+          }
+        ]
+      }
+    },
+    {
+      "label": "A4: Prohibits external researchers from accessing unpublished data",
+      "claim": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authorisation.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9945910449693852,
+      "passed": true,
+      "note": "Direct match from story1.txt line 7",
+      "diagnostics": {
+        "queries": [
+          "The organisation prohibits external researchers from accessing its unpublished experimental data without written authorisation.",
+          "organisation prohibit"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.99462890625,
+            "override": null,
+            "rerank_score": 10.17615795135498
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -8.139887809753418
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98974609375,
+            "override": null,
+            "rerank_score": -8.48009967803955
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9921875,
+            "override": null,
+            "rerank_score": -8.861761093139648
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -9.064984321594238
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99658203125,
+            "override": null,
+            "rerank_score": -9.210468292236328
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9951171875,
+            "override": null,
+            "rerank_score": -9.364058494567871
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -9.742193222045898
+          }
+        ]
+      }
+    },
+    {
+      "label": "A5: Dr. Arjun Mehta resigned in September 2025",
+      "claim": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9970471141754114,
+      "passed": true,
+      "note": "Direct match from story1.txt line 9",
+      "diagnostics": {
+        "queries": [
+          "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+          "Mehta resign",
+          "Mehta 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": 10.668473243713379
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98828125,
+            "override": null,
+            "rerank_score": -4.193630218505859
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.990234375,
+            "override": null,
+            "rerank_score": -4.546634674072266
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98974609375,
+            "override": null,
+            "rerank_score": -5.346282005310059
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -6.515703201293945
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.370849609375,
+            "override": "no entity overlap",
+            "rerank_score": -6.611367225646973
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98388671875,
+            "override": null,
+            "rerank_score": -8.55260181427002
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9765625,
+            "override": null,
+            "rerank_score": -9.101314544677734
+          }
+        ]
+      }
+    },
+    {
+      "label": "B1: Dr. Arjun Mehta resigned (separate)",
+      "claim": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9970471141754114,
+      "passed": true,
+      "note": "First claim from compound sentence, tested independently",
+      "diagnostics": {
+        "queries": [
+          "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+          "Mehta resign",
+          "Mehta 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": 10.668473243713379
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98828125,
+            "override": null,
+            "rerank_score": -4.193630218505859
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.990234375,
+            "override": null,
+            "rerank_score": -4.546634674072266
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98974609375,
+            "override": null,
+            "rerank_score": -5.346282005310059
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -6.515703201293945
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.370849609375,
+            "override": "no entity overlap",
+            "rerank_score": -6.611367225646973
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98388671875,
+            "override": null,
+            "rerank_score": -8.55260181427002
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9765625,
+            "override": null,
+            "rerank_score": -9.101314544677734
+          }
+        ]
+      }
+    },
+    {
+      "label": "B2: Helios no plans for facility outside India (separate)",
+      "claim": "Helios has no plans to establish a permanent research facility outside India.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9965508138098313,
+      "passed": true,
+      "note": "Second claim from compound sentence, tested independently",
+      "diagnostics": {
+        "queries": [
+          "Helios has no plans to establish a permanent research facility outside India.",
+          "Helios have"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.99658203125,
+            "override": null,
+            "rerank_score": 10.371078491210938
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -1.977311134338379
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.73583984375,
+            "override": null,
+            "rerank_score": -7.301351070404053
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -8.40273666381836
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -8.614583969116211
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -9.696420669555664
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9990234375,
+            "override": null,
+            "rerank_score": -10.401793479919434
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -10.671446800231934
+          }
+        ]
+      }
+    },
+    {
+      "label": "C: Compound sentence decomposition",
+      "claim": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025 and also Helios has no plans to establish a permanent research facility outside India.",
+      "expected": "2 claims",
+      "actual": "2 claims",
+      "confidence": 0.0,
+      "passed": true,
+      "note": "Compound sentence split into 2 independent atomic claims",
+      "diagnostics": {}
+    },
+    {
+      "label": "D1: Paraphrase - Maya Sen appointment (paraphrased)",
+      "claim": "Maya Sen was appointed chief scientific officer at Helios in March 2023.",
+      "expected": "SUPPORTED",
+      "actual": "SUPPORTED",
+      "confidence": 0.9828757976906011,
+      "passed": true,
+      "note": "Synthetic paraphrase of story1.txt line 1",
+      "diagnostics": {
+        "queries": [
+          "Maya Sen was appointed chief scientific officer at Helios in March 2023.",
+          "Sen appoint",
+          "Sen 2023"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.98291015625,
+            "override": null,
+            "rerank_score": 10.26138687133789
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98876953125,
+            "override": null,
+            "rerank_score": -3.5471577644348145
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9921875,
+            "override": null,
+            "rerank_score": -7.169294357299805
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.81640625,
+            "override": null,
+            "rerank_score": -7.620840072631836
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.91357421875,
+            "override": null,
+            "rerank_score": -8.008800506591797
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99609375,
+            "override": null,
+            "rerank_score": -8.503251075744629
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -9.656076431274414
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99462890625,
+            "override": null,
+            "rerank_score": -10.615958213806152
+          }
+        ]
+      }
+    },
+    {
+      "label": "D2: Paraphrase - research projects completed (paraphrased)",
+      "claim": "Helios finished 12 major research projects during 2025.",
+      "expected": "NOT ENOUGH INFORMATION",
+      "actual": "NOT ENOUGH INFORMATION",
+      "confidence": 0.0,
+      "passed": true,
+      "note": "Synthetic paraphrase of story1.txt line 5 (NLI cannot confirm paraphrase entailment)",
+      "diagnostics": {
+        "queries": [
+          "Helios finished 12 major research projects during 2025.",
+          "Helios finish",
+          "Helios 12",
+          "Helios 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.7900390625,
+            "override": null,
+            "rerank_score": 6.047642707824707
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": 2.5587801933288574
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99169921875,
+            "override": null,
+            "rerank_score": -0.6757861375808716
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -3.909360647201538
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.994140625,
+            "override": null,
+            "rerank_score": -5.186224937438965
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.0933837890625,
+            "override": "not topically addressed",
+            "rerank_score": -7.2604217529296875
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": -10.222530364990234
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -10.896949768066406
+          }
+        ]
+      }
+    },
+    {
+      "label": "D3: Paraphrase - Jaipur lab operational (paraphrased)",
+      "claim": "The new laboratory in Jaipur started operating in January 2026.",
+      "expected": "SUPPORTED",
+      "actual": "CONTESTED",
+      "confidence": 0.997004375693331,
+      "passed": false,
+      "note": "Synthetic paraphrase of story1.txt line 11",
+      "diagnostics": {
+        "queries": [
+          "The new laboratory in Jaipur started operating in January 2026.",
+          "laboratory start",
+          "laboratory 2026"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "SUPPORTS",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": 9.62381362915039
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.89501953125,
+            "override": null,
+            "rerank_score": -4.826759338378906
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.89453125,
+            "override": null,
+            "rerank_score": -5.354709148406982
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.9833984375,
+            "override": null,
+            "rerank_score": -6.473891735076904
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.250244140625,
+            "override": "no entity overlap",
+            "rerank_score": -6.737166881561279
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.96435546875,
+            "override": null,
+            "rerank_score": -7.694361686706543
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -9.36452865600586
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9814453125,
+            "override": null,
+            "rerank_score": -10.706661224365234
+          }
+        ]
+      }
+    },
+    {
+      "label": "E1: Wrong number - 12 changed to 15 projects",
+      "claim": "The institute successfully completed 15 major research projects in 2025.",
+      "expected": "REFUTED",
+      "actual": "REFUTED",
+      "confidence": 0.9984621944428163,
+      "passed": true,
+      "note": "Synthetic: altered number from 12 to 15",
+      "diagnostics": {
+        "queries": [
+          "The institute successfully completed 15 major research projects in 2025.",
+          "institute complete",
+          "institute 15",
+          "institute 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": 9.524035453796387
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": 2.886993885040283
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.95849609375,
+            "override": null,
+            "rerank_score": -1.2987391948699951
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -2.1998634338378906
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98828125,
+            "override": null,
+            "rerank_score": -4.280693531036377
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -6.348451614379883
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -8.423198699951172
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.97900390625,
+            "override": null,
+            "rerank_score": -8.638800621032715
+          }
+        ]
+      }
+    },
+    {
+      "label": "E2: Wrong date - March 2023 changed to March 2024",
+      "claim": "Dr. Maya Sen joined the organisation in March 2024 as its chief scientific officer.",
+      "expected": "NOT ENOUGH INFORMATION",
+      "actual": "NOT ENOUGH INFORMATION",
+      "confidence": 0.0,
+      "passed": true,
+      "note": "Synthetic: altered date from 2023 to 2024 (temporal override correctly downgrades different-period REFUTE to NEUTRAL)",
+      "diagnostics": {
+        "queries": [
+          "Dr. Maya Sen joined the organisation in March 2024 as its chief scientific officer.",
+          "Sen join",
+          "Sen 2024"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.0008101463317871094,
+            "override": "different time period",
+            "rerank_score": 10.62015438079834
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.82666015625,
+            "override": null,
+            "rerank_score": -4.0888671875
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -6.299280166625977
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9599609375,
+            "override": null,
+            "rerank_score": -7.030494689941406
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -7.078217506408691
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9970703125,
+            "override": null,
+            "rerank_score": -8.116996765136719
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9921875,
+            "override": null,
+            "rerank_score": -9.834480285644531
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": -10.100324630737305
+          }
+        ]
+      }
+    },
+    {
+      "label": "E3: Negation - institute HAS discontinued climate modelling",
+      "claim": "The institute has discontinued its climate modelling programme.",
+      "expected": "REFUTED",
+      "actual": "REFUTED",
+      "confidence": 0.9984748160368259,
+      "passed": true,
+      "note": "Synthetic: negated claim (story1 says NOT discontinued)",
+      "diagnostics": {
+        "queries": [
+          "The institute has discontinued its climate modelling programme.",
+          "institute discontinue"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": 9.713985443115234
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.94873046875,
+            "override": null,
+            "rerank_score": -4.111184120178223
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.666015625,
+            "override": null,
+            "rerank_score": -6.380053520202637
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.86962890625,
+            "override": null,
+            "rerank_score": -6.652738571166992
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.92041015625,
+            "override": null,
+            "rerank_score": -8.909341812133789
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.990234375,
+            "override": null,
+            "rerank_score": -9.735806465148926
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.6455078125,
+            "override": null,
+            "rerank_score": -9.939807891845703
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -10.78104019165039
+          }
+        ]
+      }
+    },
+    {
+      "label": "E4: Negation - Helios DOES have plans for facility outside India",
+      "claim": "Helios has plans to establish a permanent research facility outside India.",
+      "expected": "REFUTED",
+      "actual": "REFUTED",
+      "confidence": 0.997493703182657,
+      "passed": true,
+      "note": "Synthetic: negated claim (story1 says NO plans)",
+      "diagnostics": {
+        "queries": [
+          "Helios has plans to establish a permanent research facility outside India.",
+          "Helios have"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": 9.640298843383789
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99951171875,
+            "override": null,
+            "rerank_score": -0.8436654806137085
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98974609375,
+            "override": null,
+            "rerank_score": -6.615004539489746
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99853515625,
+            "override": null,
+            "rerank_score": -7.839798927307129
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9990234375,
+            "override": null,
+            "rerank_score": -7.8476409912109375
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99951171875,
+            "override": null,
+            "rerank_score": -9.97453498840332
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99951171875,
+            "override": null,
+            "rerank_score": -10.561492919921875
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9990234375,
+            "override": null,
+            "rerank_score": -10.855989456176758
+          }
+        ]
+      }
+    },
+    {
+      "label": "F1: Absent claim - Helios has a branch in London",
+      "claim": "Helios has opened a branch office in London.",
+      "expected": "NOT ENOUGH INFORMATION",
+      "actual": "NOT ENOUGH INFORMATION",
+      "confidence": 0.0,
+      "passed": true,
+      "note": "Synthetic: claim not in story1.txt",
+      "diagnostics": {
+        "queries": [
+          "Helios has opened a branch office in London.",
+          "Helios open"
+        ],
+        "dense_counts": [
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.88330078125,
+            "override": null,
+            "rerank_score": -0.43122756481170654
+          },
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9990234375,
+            "override": null,
+            "rerank_score": -2.0358848571777344
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9951171875,
+            "override": null,
+            "rerank_score": -10.882698059082031
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99658203125,
+            "override": null,
+            "rerank_score": -10.90349006652832
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9990234375,
+            "override": null,
+            "rerank_score": -11.028030395507812
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.97509765625,
+            "override": null,
+            "rerank_score": -11.144540786743164
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.99755859375,
+            "override": null,
+            "rerank_score": -11.146503448486328
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.990234375,
+            "override": null,
+            "rerank_score": -11.2406644821167
+          }
+        ]
+      }
+    },
+    {
+      "label": "F2: Absent claim - Dr. Maya Sen resigned in 2025",
+      "claim": "Dr. Maya Sen resigned from her position in 2025.",
+      "expected": "NOT ENOUGH INFORMATION",
+      "actual": "REFUTED",
+      "confidence": 0.8967407548843018,
+      "passed": false,
+      "note": "Synthetic: claim not in story1.txt",
+      "diagnostics": {
+        "queries": [
+          "Dr. Maya Sen resigned from her position in 2025.",
+          "Sen resign",
+          "Sen 2025"
+        ],
+        "dense_counts": [
+          8,
+          8,
+          8
+        ],
+        "bm25_counts": [
+          8,
+          8,
+          8
+        ],
+        "fused_count": 8,
+        "after_dedup_count": 8,
+        "after_semantic_dedup_count": 8,
+        "after_relevance_filter_count": 8,
+        "after_rerank_count": 8,
+        "nli_results": [
+          {
+            "passage_text": "Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 2023 as its chief scientific offi",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9931640625,
+            "override": null,
+            "rerank_score": 4.991766929626465
+          },
+          {
+            "passage_text": "Dr. Arjun Mehta resigned from his position as director of computational research in September 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "REFUTES",
+            "conf": 0.9931640625,
+            "override": null,
+            "rerank_score": 2.2300188541412354
+          },
+          {
+            "passage_text": "According to its annual review, the institute successfully completed 12 major research projects in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.96142578125,
+            "override": null,
+            "rerank_score": -5.974655628204346
+          },
+          {
+            "passage_text": "The institute received a government research grant worth \u20b98 crore in 2025.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.94970703125,
+            "override": null,
+            "rerank_score": -6.681268215179443
+          },
+          {
+            "passage_text": "The institute's new laboratory in Jaipur became operational in January 2026.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.57470703125,
+            "override": null,
+            "rerank_score": -7.992918491363525
+          },
+          {
+            "passage_text": "The organisation prohibits external researchers from accessing its unpublished experimental data without written authori",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.998046875,
+            "override": null,
+            "rerank_score": -10.54172134399414
+          },
+          {
+            "passage_text": "The institute has not discontinued its climate modelling programme, despite reports suggesting otherwise.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.98095703125,
+            "override": null,
+            "rerank_score": -10.626739501953125
+          },
+          {
+            "passage_text": "Helios has no plans to establish a permanent research facility outside India.",
+            "doc_name": "story1.txt",
+            "page": null,
+            "nli": "NEUTRAL",
+            "conf": 0.9384765625,
+            "override": null,
+            "rerank_score": -10.89818000793457
+          }
+        ]
+      }
+    }
+  ]
+}

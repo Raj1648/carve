@@ -1,0 +1,47 @@
+﻿======================================================================
+BUILDING INDEX FROM story1.txt
+======================================================================
+.venv\Scripts\python : 
+At line:4 char:1
++ .venv\Scripts\python tests/test_story1.py 2>&1 | Out-File -FilePath t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 199/199 [00:00<00:00, 2927.81it/s]
+FAISS unavailable; using cosine similarity fallback
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+Total passages: 8
+Documents: ['story1.txt']
+Chunks per doc: {'story1.txt': 8}
+Embeddings shape: (8, 384)
+FAISS: False
+BM25: True
+  [0] story1.txt (124 chars): Helios Research Institute confirmed that Dr. Maya Sen joined the organisation in March 202
+  [1] story1.txt (105 chars): The institute has not discontinued its climate modelling programme, despite reports sugges
+  [2] story1.txt (104 chars): According to its annual review, the institute successfully completed 12 major research pro
+  [3] story1.txt (127 chars): The organisation prohibits external researchers from accessing its unpublished experimenta
+  [4] story1.txt (99 chars): Dr. Arjun Mehta resigned from his position as director of computational research in Septem
+  [5] story1.txt (76 chars): The institute's new laboratory in Jaipur became operational in January 2026.
+  [6] story1.txt (77 chars): Helios has no plans to establish a permanent research facility outside India.
+  [7] story1.txt (74 chars): The institute received a government research grant worth Rs.8 crore in 2025.
+
+======================================================================
+TEST GROUP A: Five claims from story1.txt
+======================================================================
+----------------------------------------------------------------------
+TEST: A1: Maya Sen joined as CSO in March 2023
+Claim: Dr. Maya Sen joined the organisation in March 2023 as its chief scientific officer.
+Expected: SUPPORTED | Note: Direct match from story1.txt line 1
+
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 105/105 [00:00<00:00, 2758.67it/s]
+C:\Users\NABHONIL\Desktop\trash\nlp project\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: 
+`torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights:  20%|##        | 41/202 [00:00<00:00, 381.32it/s]
+Loading weights: 100%|##########| 202/202 [00:00<00:00, 1103.40it/s]
